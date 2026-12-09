@@ -4,7 +4,7 @@
 ### In this demo, we will see how to deploy an end to end three tier MERN stack application on EKS cluster.
 #
 ### <mark>Project Deployment Flow:</mark>
-<img src="https://github.com/DevMadhup/Wanderlust-Mega-Project/blob/main/Assets/DevSecOps%2BGitOps.gif" />
+<img src="https://github.com/mrPrijat/Full-Devops-Project/blob/35345e666bdc7642b119d4296a37f4156a8230f9/Assets/DevSecOps%2BGitOps.gif" />
 
 #
 
