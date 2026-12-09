@@ -22,7 +22,7 @@
 
 ### How pipeline will look after deployment:
 - <b>CI pipeline to build and push</b>
-<img src="https://github.com/mrPrijat/Full-Devops-Project/blob/35345e666bdc7642b119d4296a37f4156a8230f9/Assets/DevSecOps%2BGitOps.gif" />
+<img src="https://github.com/mrPrijat/Full-Devops-Project/blob/556a30ad6bea589e6add1071a9b26c746faf5936/Assets/CI%20pipeline%20to%20build%20and%20push.png" />
 
 - <b>CD pipeline to update application version</b>
 ![image](https://github.com/user-attachments/assets/8fd13807-622e-45f7-af23-dcc1ba30ca5d)
