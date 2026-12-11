@@ -28,7 +28,7 @@
 ![image](https://github.com/user-attachments/assets/8fd13807-622e-45f7-af23-dcc1ba30ca5d)
 
 - <b>ArgoCD application for deployment on EKS</b>
-![image](https://github.com/user-attachments/assets/1ea9d486-656e-40f1-804d-2651efb54cf6)
+![image](Assets/CD%20pipeline%20to%20update%20application%20version.png)
 
 #
 > [!Important]
