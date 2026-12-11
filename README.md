@@ -32,7 +32,7 @@
   ![image](https://github.com/mrPrijat/Full-Devops-Project/blob/e2bdc70c962bb570b2ef2bf39bc287e4ca4b54f6/Assets/CD%20pipeline%20to%20update%20application%20version.png)
 
 - <b>ArgoCD application for deployment on EKS</b>
-  ![image](https://github.com/user-attachments/assets/1ea9d486-656e-40f1-804d-2651efb54cf6)
+  ![image](https://github.com/mrPrijat/Full-Devops-Project/blob/136efd7e8f9810463d650a5fc5b295d8ce1231d3/Assets/ArgoCD%20application%20for%20deployment%20on%20EKS.png)
 
 #
 
