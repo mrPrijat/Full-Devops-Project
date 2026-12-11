@@ -204,7 +204,7 @@ sudo apt-get install jenkins -y
 ssh-keygen
 ```
 
-![image](https://github.com/user-attachments/assets/0c8ecb74-1bc5-46f9-ad55-1e22e8092198)
+![image](/Assets/generate%20ssh%20keys%20(Master%20machine)%20to%20setup%20jenkins%20master-slave.png)
 
 #
 
@@ -228,7 +228,7 @@ ssh-keygen
 #
 
 - And your jenkins worker node is added
-  ![image](https://github.com/user-attachments/assets/cab93696-a4e2-4501-b164-8287d7077eef)
+  ![image](/Assets/jenkins%20worker%20node%20is%20added.png)
 
 #
 
@@ -303,14 +303,15 @@ sudo apt-get install trivy -y
   ```
 
   - <b> Check the port where ArgoCD server is running and expose it on security groups of a worker node</b>
-    ![image](https://github.com/user-attachments/assets/a2932e03-ebc7-42a6-9132-82638152197f)
+    ![image](/Assets/Check%20the%20port%20where%20ArgoCD%20server%20is%20running%20and%20expose%20it%20on%20security%20groups%20of%20a%20worker%20node.png)
   - <b>Access it on browser, click on advance and proceed with</b>
   ```bash
   <public-ip-worker>:<port>
   ```
-  ![image](https://github.com/user-attachments/assets/29d9cdbd-5b7c-44b3-bb9b-1d091d042ce3)
-  ![image](https://github.com/user-attachments/assets/08f4e047-e21c-4241-ba68-f9b719a4a39a)
-  ![image](https://github.com/user-attachments/assets/1ffa85c3-9055-49b4-aab0-0947b95f0dd2)
+  ![image](/Assets/Access%20it%20on%20browser,%20click%20on%20advance%20and%20proceed%20with1.png)
+  ![image](/Assets/Access%20it%20on%20browser,%20click%20on%20advance%20and%20proceed%20with2.png)
+  ![image](/Assets/Access%20it%20on%20browser,%20click%20on%20advance%20and%20proceed%20with3.png)
+
   - <b>Fetch the initial password of argocd server</b>
   ```bash
   kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d; echo
